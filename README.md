@@ -1,43 +1,43 @@
-# Astro Starter Kit: Minimal
+# Astro Clock
 
-```sh
-npm create astro@latest -- --template minimal
+A minimal Astro.js app displaying a live ticking clock in 24-hour format, styled with Tailwind CSS.
+
+## Features
+
+- **Live updates** — ticks every second
+- **24-hour format** — HH:MM:SS
+- **CST timezone** — America/Chicago (handles daylight saving automatically)
+- **Tailwind CSS** — clean, minimal dark theme
+- **Responsive** — scales from mobile to desktop
+
+## Getting Started
+
+```bash
+npm install
+npm run dev
 ```
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+Open [http://localhost:4321](http://localhost:4321)
 
-## 🚀 Project Structure
+## Project Structure
 
-Inside of your Astro project, you'll see the following folders and files:
-
-```text
-/
-├── public/
-├── src/
-│   └── pages/
-│       └── index.astro
-└── package.json
+```
+src/
+├── components/
+│   └── Clock.astro    # Live clock component
+├── layouts/
+│   └── Layout.astro   # Base HTML layout
+├── pages/
+│   └── index.astro    # Home page
+└── styles/
+    └── global.css     # Tailwind imports
 ```
 
-Astro looks for `.astro` or `.md` files in the `src/pages/` directory. Each page is exposed as a route based on its file name.
+## Built With
 
-There's nothing special about `src/components/`, but that's where we like to put any Astro/React/Vue/Svelte/Preact components.
+- [Astro](https://astro.build/) — static site generator with island architecture
+- [Tailwind CSS](https://tailwindcss.com/) — utility-first CSS
 
-Any static assets, like images, can be placed in the `public/` directory.
+## License
 
-## 🧞 Commands
-
-All commands are run from the root of the project, from a terminal:
-
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
-
-## 👀 Want to learn more?
-
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+MIT
