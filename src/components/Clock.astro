@@ -1,0 +1,30 @@
+---
+// No server-side logic needed
+---
+<div id="clock" class="font-mono text-6xl md:text-8xl text-white tracking-wider">
+  --:--:--
+</div>
+
+<script>
+  function updateClock() {
+    const clock = document.getElementById('clock');
+    if (!clock) return;
+    
+    const now = new Date();
+    const timeString = now.toLocaleTimeString('en-US', {
+      hour12: false,
+      hour: '2-digit',
+      minute: '2-digit',
+      second: '2-digit',
+      timeZone: 'America/Chicago' // CST/CDT
+    });
+    
+    clock.textContent = timeString;
+  }
+  
+  // Initial update
+  updateClock();
+  
+  // Update every second
+  setInterval(updateClock, 1000);
+</script>
